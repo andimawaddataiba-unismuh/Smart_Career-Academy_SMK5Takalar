@@ -1,1 +1,0 @@
-# smk3-takalar
